@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Main",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/main",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build Main",
+      "stopOnEntry": false,
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Debug Tests",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/test_vector",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Build Tests",
+      "stopOnEntry": false,
+      "console": "integratedTerminal"
+    }
+  ]
+}
